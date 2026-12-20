@@ -74,20 +74,20 @@ python scripts/p4_predict.py data/test_keypoints/basic/Deadlift/deadlift_01.npy 
 폴더 이름이 곧 라벨입니다(`Benchpress`, `Deadlift`, `Squat`).
 
 ```
-scripts/        실행 코드, settings.py는 실험 설정
-utils/          키포인트 3D 보기
 checkpoints/    학습된 모델 (시드 42)
-results/        점수, 혼동 행렬, 시퀀스별 예측
 data/
-  segments.csv             영상마다 운동 시작·끝 시각, 반복 수, fps, 어디에 썼는지
-  youtube_sources.csv      유튜브 영상 출처
+  dataset/                 p2가 만든 시퀀스와 labels.json
+  extra_keypoints/         밀리터리 프레스. 클래스가 아니며 실패 분석에만 사용
+  extra_train_keypoints/   학습에만 더한 정면 스쿼트 5개
+  frame_times/             남긴 프레임의 원래 시각
   full_keypoints/          영상 전체의 키포인트
   raw_keypoints/           학습/검증 영상의 운동 구간
-  extra_train_keypoints/   학습에만 더한 정면 스쿼트 5개
   test_keypoints/          테스트 영상 (basic, occluded, angle)
-  extra_keypoints/         밀리터리 프레스. 클래스가 아니며 실패 분석에만 사용
-  frame_times/             남긴 프레임의 원래 시각
-  dataset/                 p2가 만든 시퀀스와 labels.json
+  segments.csv             영상마다 운동 시작·끝 시각, 반복 수, fps, 어디에 썼는지
+  youtube_sources.csv      유튜브 영상 출처
+results/        점수, 혼동 행렬, 시퀀스별 예측
+scripts/        실행 코드, settings.py는 실험 설정
+utils/          키포인트 3D 보기
 ```
 
 ## 5. 유튜브 영상 출처
