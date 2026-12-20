@@ -1,0 +1,7 @@
+video,sequences,predicted,sequences_Benchpress,sequences_Deadlift,sequences_Squat,mean_confidence
+militarypress_01,33,Squat,5,1,27,0.959
+militarypress_02,35,Squat,1,1,33,0.949
+militarypress_03,36,Squat,9,0,27,0.931
+militarypress_04,35,Squat,5,0,30,0.928
+militarypress_05,35,Squat,7,1,27,0.908
+militarypress_06,28,Squat,8,2,18,0.908

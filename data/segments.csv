@@ -1,0 +1,79 @@
+class,name,split,start_sec,end_sec,reps,fps,source
+Benchpress,benchpress_01,basic,2.3,30.1,11,59.37183383991895,filmed by me
+Benchpress,benchpress_02,basic,8.9,31.6,10,59.11034294551078,filmed by me
+Benchpress,benchpress_04,basic,15.5,27.3,5,59.88445822178385,filmed by me
+Benchpress,benchpress_05,basic,13.0,27.8,6,59.884527592534575,filmed by me
+Benchpress,benchpress_06,basic,10.0,17.2,3,59.436960799152416,filmed by me
+Deadlift,deadlift_01,basic,10.0,22.2,2,59.05125408942203,filmed by me
+Deadlift,deadlift_02,basic,11.7,15.5,1,58.32209333693013,filmed by me
+Deadlift,deadlift_03,basic,12.1,15.9,1,58.61593603529087,filmed by me
+Deadlift,deadlift_04,basic,16.4,20.5,1,59.89650711513583,filmed by me
+Deadlift,deadlift_05,basic,20.5,24.5,1,58.93254262416605,filmed by me
+Squat,squat_01,basic,5.1,20.2,6,59.366703360745966,filmed by me
+Squat,squat_04,basic,6.1,17.1,5,59.58729422675632,filmed by me
+Squat,squat_07,basic,25.9,35.7,3,59.650465620614874,filmed by me
+Benchpress,benchpress_03,occluded,13.5,27.6,6,59.48438482498428,filmed by me
+Deadlift,deadlift_06,occluded,15.6,19.4,1,59.110803962220686,filmed by me
+Squat,squat_02,occluded,8.9,21.9,6,59.597205096588574,filmed by me
+Squat,squat_03,occluded,9.4,20.6,5,58.86051080550098,filmed by me
+Squat,squat_05,occluded,8.7,23.2,5,58.84739291254027,filmed by me
+Squat,squat_06,occluded,11.1,19.5,3,59.482574299764806,filmed by me
+Benchpress,benchpress_angle_01,angle,36.7,59.0,,29.97002997002997,YouTube
+Benchpress,benchpress_angle_02,angle,20.6,48.2,,29.97002997002997,YouTube
+Deadlift,deadlift_angle_01,angle,35.5,58.7,,30.0,YouTube
+Squat,squat_angle_01,angle,9.3,19.0,3,30.0,YouTube
+Squat,squat_angle_02,angle,3.4,10.6,,29.97002997002997,YouTube
+Benchpress,benchpress_07,train,13.0,23.0,4,59.887066415703146,filmed by me
+Benchpress,benchpress_08,train,10.5,24.8,6,59.8861946993387,filmed by me
+Benchpress,benchpress_09,train,9.7,23.6,6,59.884033072049824,filmed by me
+Benchpress,benchpress_10,train,12.5,22.6,4,59.885160999774826,filmed by me
+Benchpress,benchpress_11,train,10.0,17.6,3,59.93957703927492,filmed by me
+Benchpress,benchpress_12,train,22.8,34.0,5,59.94005994005994,filmed by me
+Benchpress,benchpress_13,train,22.1,32.2,4,59.94048111101926,filmed by me
+Benchpress,benchpress_14,train,7.3,21.0,5,59.88421179592329,filmed by me
+Benchpress,benchpress_15,train,10.2,20.1,4,59.88454137267479,filmed by me
+Benchpress,benchpress_16,train,27.1,38.3,5,59.886014905743096,filmed by me
+Benchpress,benchpress_17,train,15.4,24.6,4,59.88489822018544,filmed by me
+Benchpress,benchpress_18,train,11.0,20.4,3,59.8867304061872,filmed by me
+Benchpress,benchpress_19,train,10.9,20.4,4,59.88575640316934,filmed by me
+Benchpress,benchpress_train_01,train,3.3,9.3,3,30.0,YouTube
+Benchpress,benchpress_train_02,train,1.0,8.0,,29.97002997002997,YouTube
+Benchpress,benchpress_train_03,train,2.1,11.9,5,60.0,YouTube
+Benchpress,benchpress_train_04,train,4.1,10.1,3,30.0,YouTube
+Benchpress,benchpress_train_05,train,15.9,32.0,7,30.0,YouTube
+Benchpress,benchpress_train_06,train,15.0,27.0,,30.0,YouTube
+Deadlift,deadlift_07,train,10.3,23.8,2,59.88552349153351,filmed by me
+Deadlift,deadlift_08,train,11.5,20.4,2,59.88708159698884,filmed by me
+Deadlift,deadlift_09,train,11.9,21.8,2,59.88540447292218,filmed by me
+Deadlift,deadlift_10,train,17.9,29.8,2,59.886578449905485,filmed by me
+Deadlift,deadlift_11,train,19.2,29.7,2,59.88645737299238,filmed by me
+Deadlift,deadlift_12,train,21.3,32.6,2,59.886258431424416,filmed by me
+Deadlift,deadlift_13,train,12.6,16.9,1,59.88623435722412,filmed by me
+Deadlift,deadlift_14,train,25.9,30.2,1,59.88418624358552,filmed by me
+Deadlift,deadlift_train_01,train,20.8,30.3,,30.0,YouTube
+Deadlift,deadlift_train_02,train,5.5,27.5,,30.0,YouTube
+Deadlift,deadlift_train_03,train,0.2,9.4,,29.97002997002997,YouTube
+Deadlift,deadlift_train_04,train,0.7,3.2,1,29.97002997002997,YouTube
+Deadlift,deadlift_train_05,train,7.5,21.5,,30.0,YouTube
+Deadlift,deadlift_train_06,train,1.4,16.8,6,30.0,YouTube
+Squat,squat_08,train,11.6,17.5,3,59.88660524450744,filmed by me
+Squat,squat_09,train,17.7,23.7,3,59.88537202457789,filmed by me
+Squat,squat_10,train,15.0,21.2,3,59.88580385132109,filmed by me
+Squat,squat_11,train,16.7,25.5,4,59.886347078537085,filmed by me
+Squat,squat_12,train,10.5,16.8,3,59.88360425446518,filmed by me
+Squat,squat_13,train,11.0,19.5,4,59.88435128297795,filmed by me
+Squat,squat_train_01,train,0.9,9.9,3,60.0,YouTube
+Squat,squat_train_03,train,9.2,29.8,6,30.0,YouTube
+Squat,squat_train_05,train,11.2,28.8,8,29.970087436723425,YouTube
+Squat,squat_train_06,train,11.8,14.3,1,29.97002997002997,YouTube
+Squat,squat_front_01,extra_train,1.2,4.1,1,29.96914940502424,YouTube
+Squat,squat_front_02,extra_train,4.9,14.0,5,29.97002997002997,YouTube
+Squat,squat_front_03,extra_train,3.2,25.4,6,29.97002997002997,YouTube
+Squat,squat_front_05,extra_train,0.5,7.9,3,29.97002997002997,YouTube
+Squat,squat_front_06,extra_train,0.0,6.0,2,30.0,YouTube
+Militarypress,militarypress_01,extra,,,,59.884332281808625,filmed by me
+Militarypress,militarypress_02,extra,,,,59.884659746251444,filmed by me
+Militarypress,militarypress_03,extra,,,,59.88607281433171,filmed by me
+Militarypress,militarypress_04,extra,,,,59.88771054273238,filmed by me
+Militarypress,militarypress_05,extra,,,,59.883965357773484,filmed by me
+Militarypress,militarypress_06,extra,,,,59.88725544379352,filmed by me

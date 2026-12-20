@@ -1,0 +1,4 @@
+test,videos,sequences,sequence_accuracy,video_accuracy
+basic,13,274,1.0,1.0
+occluded,6,111,0.7387,0.8333
+angle,5,173,0.9884,1.0

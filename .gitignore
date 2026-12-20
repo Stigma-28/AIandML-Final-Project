@@ -1,5 +1,11 @@
+# videos are not uploaded (faces, location data)
+*.MOV
+*.mov
+*.mp4
+data/raw_videos/
 __pycache__/
+*.pyc
 .DS_Store
-final_project_github/data/raw_videos/
-final_project_github/data/processed/
-final_project_github/data/output/
+.vscode/
+.venv/
+venv/
