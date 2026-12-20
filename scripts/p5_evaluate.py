@@ -1,8 +1,9 @@
-"""Step 6: score the trained model on the three test sets, which were not used for training or validation.
+"""Step 6: score the trained model on the test videos, which were not used for training or validation.
 
   basic     my own videos from the angles that were also trained
   occluded  my own videos where the bar, plates or rack hide the body
   angle     YouTube videos from other angles
+  new_regular, new_occluded  YouTube videos chosen after the final model was fixed
 
 Reads  checkpoints/best_mlp.pth, data/dataset/labels.json, data/test_keypoints/, data/extra_keypoints/, data/frame_times/
 Writes results/summary.csv                    accuracy per test set, by sequence and by video
@@ -27,7 +28,7 @@ from p3_train_mlp import load_model
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 OUT = ROOT / "results"
-TEST_SETS = ["basic", "occluded", "angle"]
+TEST_SETS = ["basic", "occluded", "angle", "new_regular", "new_occluded"]
 
 
 def confusion(true, pred, n):

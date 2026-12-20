@@ -4,7 +4,7 @@ Reads  data/segments.csv                          class, name, split, start_sec,
        data/full_keypoints/<Class>/<name>.npz     keypoints of the whole video (from p1)
 Writes data/raw_keypoints/<Class>/<name>.npy      training videos, p2 splits them into train / validation
        data/extra_train_keypoints/<Class>/        videos added to the training side only
-       data/test_keypoints/<test>/<Class>/        test videos: basic, occluded, angle
+       data/test_keypoints/<test>/<Class>/        test videos: basic, occluded, angle, new_regular, new_occluded
        data/extra_keypoints/<Class>/              military press, not a class (failure analysis only)
        data/frame_times/<name>.npy                time (s) of every kept frame in the original video
 
@@ -26,6 +26,8 @@ FOLDERS = {
     "basic": "test_keypoints/basic",
     "occluded": "test_keypoints/occluded",
     "angle": "test_keypoints/angle",
+    "new_regular": "test_keypoints/new_regular",
+    "new_occluded": "test_keypoints/new_occluded",
     "extra": "extra_keypoints",
 }
 

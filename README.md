@@ -4,9 +4,11 @@
 
 ## 1. 설치
 
-Python 3.11에서 확인했습니다. 모든 명령은 이 README가 있는 폴더에서 실행합니다.
+**Python 3.11이 필요합니다.** 3.9에서는 설치되지 않습니다. 모든 명령은 이 README가 있는 폴더에서 실행합니다.
 
 ```
+conda create -n final python=3.11
+conda activate final
 pip install -r requirements.txt
 ```
 
@@ -21,7 +23,7 @@ pip install -r requirements.txt
 | 2 | `python scripts/p2_create_dataset.py` | 영상 단위로 학습/검증을 나누고, 30프레임 시퀀스로 자릅니다. |
 | 3 | `python scripts/p3_train_mlp.py` | **학습**합니다. 모델은 `checkpoints/best_mlp.pth`에 저장됩니다. |
 | 4 | `python scripts/p4_predict.py` | **데모**입니다. 테스트 영상 하나를 예측합니다. |
-| 5 | `python scripts/p5_evaluate.py` | 테스트 세 종류를 채점하고 `results/`에 저장합니다. |
+| 5 | `python scripts/p5_evaluate.py` | 테스트 세 종류와 새 영상을 채점하고 `results/`에 저장합니다. |
 
 - 학습된 모델이 들어 있어서 4번과 5번만 실행해도 됩니다.
 - 높이 보정은 하지 않았습니다. 대신 p1_3에서 운동 구간을 자릅니다.
@@ -57,15 +59,15 @@ python scripts/p4_predict.py data/test_keypoints/basic/Deadlift/deadlift_01.npy 
 
 최종 모델을 정한 뒤, 전에 쓰지 않은 채널에서 유튜브 영상 17개를 골라 한 번만 채점했습니다. 새로 학습하지 않았습니다.
 
-| 새 영상 | 베이스라인 (실험 0) | 최종 모델 (실험 6) |
-|---|---|---|
-| 일반 영상 9개 | 0.691 ± 0.113 | **0.830 ± 0.011** |
-| 가려진 영상 8개 | 0.789 ± 0.120 | **0.890 ± 0.017** |
+| 새 영상 | 베이스라인 (실험 0) | 최종 모델 (실험 6) | 이 레포의 모델 (시드 42) |
+|---|---|---|---|
+| 일반 영상 9개 (new_regular) | 0.691 ± 0.113 | **0.830 ± 0.011** | 0.818 |
+| 가려진 영상 8개 (new_occluded) | 0.789 ± 0.120 | **0.890 ± 0.017** | 0.866 |
 
-- 시퀀스 accuracy이고, 시드 3개의 평균 ± 표준편차입니다.
-- 실험 3, 5, 7은 두 가지 모두 최종 모델보다 높았습니다. 이 점수로 모델을 다시 고르지는 않았습니다.
+- 시퀀스 accuracy입니다. 가운데 두 칸은 시드 3개의 평균 ± 표준편차이고, 마지막 칸은 p5를 실행하면 나오는 점수입니다.
+- 실험 3, 5, 7은 두 가지 모두 최종 모델보다 높았습니다. 실험 1은 일반 영상에서(0.877), 실험 2는 가려진 영상에서(0.914) 더 높았습니다.
+- 그래서 방향을 영상 전체에서 구한 효과(실험 6)는 새 영상에서 확인되지 않았습니다. 확인된 것은 베이스라인보다 낫다는 것까지입니다. 이 점수로 모델을 다시 고르지는 않았습니다.
 - 17개 중 4개는 MediaPipe가 운동하는 사람이 아니라 보조자를 따라갔습니다(1개는 앞부분만). 빼지 않고 모두 채점했습니다.
-- 새 영상의 키포인트는 이 레포에 넣지 않았습니다.
 
 다른 실험을 다시 하려면 `scripts/settings.py`의 값을 바꾸고 p2, p3, p5를 차례로 실행합니다. 실험마다 쓸 값은 그 파일 위쪽에 적어 두었습니다. 실험 5는 실험 2와 3의 확률을 평균한 계산이라 코드에 넣지 않았습니다.
 
@@ -82,7 +84,7 @@ data/
   frame_times/             남긴 프레임의 원래 시각
   full_keypoints/          영상 전체의 키포인트
   raw_keypoints/           학습/검증 영상의 운동 구간
-  test_keypoints/          테스트 영상 (basic, occluded, angle)
+  test_keypoints/          테스트 영상 (basic, occluded, angle)과 새 영상 (new_regular, new_occluded)
   segments.csv             영상마다 운동 시작·끝 시각, 반복 수, fps, 어디에 썼는지
   youtube_sources.csv      유튜브 영상 출처
 results/        점수, 혼동 행렬, 시퀀스별 예측
