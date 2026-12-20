@@ -7,7 +7,7 @@
 **Python 3.11이 필요합니다.** 3.9에서는 설치되지 않습니다. 모든 명령은 이 README가 있는 폴더에서 실행합니다.
 
 ```
-conda create -n final python=3.11
+conda create -n final -c conda-forge --override-channels python=3.11
 conda activate final
 pip install -r requirements.txt
 ```
